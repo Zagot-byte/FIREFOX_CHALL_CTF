@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Environments
+venv/
+env/
+
+# Output
+output/
+firefox_challenge_dist/
+*.zip
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Docker
+.env

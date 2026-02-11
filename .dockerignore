@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Output files
+output/
+firefox_challenge_dist/
+*.zip
+
+# Old/archived files
+*_ARCH.py
+*_debian.py
+
+# Git
+.git/
+
+# Documentation
+README.md
+PROJECT_SUMMARY.md
+
+# Docker files (don't copy into container)
+Dockerfile
+.dockerignore
+docker-compose.yml
+.env.example
+.env

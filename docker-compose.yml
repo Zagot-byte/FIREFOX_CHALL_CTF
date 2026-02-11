@@ -1,0 +1,17 @@
+services:
+  firefox-chall-gen:
+    build: .
+    image: firefox-chall-gen:latest
+    container_name: firefox-chall-generator
+    volumes:
+      - ./output:/output
+    environment:
+      - TARGET_URL
+      - USERNAME
+      - FLAG
+    command: >
+      --url "${TARGET_URL:-https://vault.example.com}"
+      --user "${USERNAME:-administrator}"
+      --flag "${FLAG:-CTF{change_me}}"
+      --out /output/challenge_dist
+      --zip /output/firefox_challenge.zip
